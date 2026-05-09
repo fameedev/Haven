@@ -1,0 +1,59 @@
+.frame-cont {
+  width: 100%;
+  height: 35px;
+  background-color:#ffffff00;
+  display: flex;
+  position: fixed;
+  top: 0;
+  flex-shrink: 0;
+}
+
+.frames {
+  display: flex;
+  align-items: center;
+  flex: 0.3;
+  z-index: 100;
+  justify-content: end;
+  gap: 5px;
+  height: 100%;
+}
+
+.minimize,
+.maximize,
+.close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 100%;
+  cursor: pointer;
+}
+
+.panel {
+  flex: 1.7;
+  -webkit-app-region: drag;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.minimize:hover,
+.maximize:hover,
+.close:hover {
+  background-color: rgba(56, 45, 45, 0.087);
+}
+
+.settings{
+  margin-left: 20px;
+}
+
+.user-cont{
+  width: 34px;
+  height: 34px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: solid rgba(255, 255, 255, 0.055) 2px;
+  margin-left: 15px;
+}

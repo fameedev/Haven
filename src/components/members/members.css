@@ -1,0 +1,28 @@
+.members,.sticky,.bgm{
+    position: fixed;
+    right: 6px;
+    top: 35px;
+    width: 22.8%;
+    bottom: 58%;
+    background: rgba(20, 24, 35, 0.35);
+    backdrop-filter: blur(30px);
+    border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.members{
+    padding: 15px;
+    width: 20.54%;
+    font-family: "inter";
+    font-size: 13px;
+}
+
+.top-mem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.count{
+    font-size: 12px;
+}
